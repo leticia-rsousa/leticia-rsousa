@@ -2,7 +2,7 @@
 width="100%" />
 
 <p align = "center">
-<strong>Estudante de Ciência da Computação | Dados & Análise de Sistemas</strong>
+<strong>Estudante de Ciência da Computação | Dados</strong>
 </p>
 
 ---
