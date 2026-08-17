@@ -8,7 +8,7 @@ width="100%" />
 ---
 ## 👩🏻‍💻 Sobre mim 
 
-Estudante de Ciência da Computação com interesse em tecnologia, análise de dados e análise de sistemas. Busco aprimorar meus conhecimentos em programação, resolução de problemas e compreensão do funcionamento de aplicações. Tenho interesse em aprender na prática e contribuir com análise de dados e identificação de problemas em sistemas.
+Estudante de Ciência da Computação com interesse em Tecnologia e Análise de Dados. Busco aprimorar meus conhecimentos em programação, análise e visualização de dados, além de desenvolver minha capacidade de resolução de problemas. Tenho interesse em aplicar meus conhecimentos na prática, utilizando a tecnologia e os dados para gerar insights, identificar oportunidades e apoiar a tomada de decisões.
 
 ---
 ## 📚 O que estou aprendendo no momento
